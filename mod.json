@@ -1,0 +1,41 @@
+{
+    "geode": "v6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "langit.frame-window-counter",
+    "name": "Frame Window Counter",
+    "version": "v0.3.0",
+    "developer": "Langit",
+    "description": "Live input frame capture, measured physics-window boundary scanner, macro timing import, and statistics.",
+    "tags": [
+        "utility"
+    ],
+    "settings": {
+        "manual-window": {
+            "type": "int",
+            "name": "Manual frame window",
+            "description": "Window assigned by Stamp Latest.",
+            "default": 1,
+            "min": 1,
+            "max": 12,
+            "control": {
+                "slider": true,
+                "input": true,
+                "slider-step": 1
+            }
+        },
+        "macro-file": {
+            "type": "string",
+            "name": "Macro CSV filename",
+            "description": "CSV file inside this mod's save folder. Example: frame-windows.csv",
+            "default": "frame-windows.csv"
+        },
+        "boundary-file": {
+            "type": "string",
+            "name": "Boundary Trial CSV filename",
+            "description": "CSV in this mod save folder: offset_frames,accepted,player2",
+            "default": "boundary-trials.csv"
+        }
+    }
+}
